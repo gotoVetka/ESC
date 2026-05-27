@@ -1,0 +1,116 @@
+/* Общие заголовки колонок */
+.tab-title {
+    text-align: center;
+    background: $primary;
+    color: $text;
+    text-style: bold;
+    padding: 1;
+    margin-bottom: 1;
+    width: 100%;
+}
+
+/* Строчный заголовок для блока с кнопкой смены темы */
+.tab-title-inline {
+    text-align: left;
+    text-style: bold;
+    color: $text;
+    padding: 1;
+    width: 65%;
+}
+
+#theme_block {
+    height: auto;
+    margin-bottom: 1;
+    background: $primary-background;
+}
+
+#btn_toggle_theme {
+    width: 35%;
+}
+
+/* Объединяем стили левых колонок (Проводников) всех трех вкладок */
+#enc_tree_container, #sign_tree_container, #cnt_tree_container {
+    width: 40%;
+    border-right: solid $primary-muted; /* Изменили на primary-muted для лучшей видимости на светлом фоне */
+    padding: 1;
+}
+
+#enc_nav_bar, #sign_nav_bar, #cnt_nav_bar {
+    height: auto;
+    margin-bottom: 1;
+}
+
+#enc_btn_up, #sign_btn_up, #cnt_btn_up {
+    width: 15%;
+    min-width: 8;
+    margin-right: 1;
+}
+
+#current_dir_label, #sign_path_input, #container_path_input {
+    width: 85%;
+}
+
+#enc_file_tree, #sign_file_tree, #cnt_file_tree {
+    height: 1fr;
+    border: solid $accent;
+}
+
+#enc_selected_label, #sign_selected_label, #cnt_selected_label {
+    margin-top: 1;
+    padding-left: 1;
+    color: $text-muted;
+}
+
+/* Правые колонки: Блоки настроек */
+#settings_container, #sign_settings_container, #cnt_settings_container {
+    width: 60%;
+    padding: 1;
+}
+
+#settings_container Select, #owner_input, #key_file_input {
+    margin-bottom: 1;
+}
+
+/* Блок ввода ключа/пароля и кнопки генерации на вкладке Encryption */
+#rsa_tools_block {
+    height: auto;
+    margin-bottom: 1;
+}
+
+#secret_input {
+    width: 75%;
+}
+
+#btn_gen_keys {
+    width: 25%;
+    margin-left: 1;
+}
+
+/* Рамки для переключателей режимов (RadioSet) */
+#action_type, #sign_action_type, #container_action_type {
+    margin-bottom: 1;
+    padding: 1;
+    border: round $primary;
+}
+
+#replace_file, #progress {
+    margin-bottom: 1;
+}
+
+#run_btn, #execute_sign_btn, #execute_container_btn {
+    width: 100%;
+    margin-bottom: 1;
+}
+
+/* Логи на всех вкладках */
+#log, #sign_log, #container_log {
+    height: 1fr;
+    border: solid $primary-muted;
+    background: $panel;
+}
+
+/* Визуальное приглушение отключенных полей ввода (disabled) */
+Input:disabled {
+    opacity: 0.5;
+    border: dashed $panel-lighten-1;
+}
